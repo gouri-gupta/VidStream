@@ -1,0 +1,16 @@
+{
+  "registeredUsers": [
+    {
+      "id": "1",
+      "email": "",
+      "password": "",
+      "image": ""
+    },
+    {
+      "id": "1285",
+      "email": "gouri.gupta220811@gmail.com",
+      "password": "gouri",
+      "image": "https://tse1.mm.bing.net/th/id/OIP.aVEzVyOOOpDDXlE2HAS0LAHaIF?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3"
+    }
+  ]
+}

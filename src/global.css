@@ -1,0 +1,118 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ nav{
+    background-color: #ffffff;
+    height: 8vh;
+    display: flex;
+    align-items: center;
+    font-size: 23px;
+    border-bottom: 1px solid #5585b5;
+    color:#5585b5 ;
+    
+ }
+
+ 
+.regilogin{
+   /*border: solid 1px black;*/
+   display: flex;
+   
+   gap:20%
+}
+/*Target Link just like anchor a tag*/
+.regilogin a{
+   text-decoration: none;
+   color:#5585b5
+}
+
+ .layout{
+    display: flex;
+ }
+
+ .sidebar{
+    width: 14%;
+    height: 100vh;
+    font-size: 20px;
+    font-weight: 400;
+    border-right: 1px solid #5585b5;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+ }
+
+ 
+ 
+.sidebar ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #5585b5;
+    display: block;
+    padding: 15px;
+    margin:  0 0 20px 0;
+    
+}
+
+.videoDataBlock{
+   width: 50rem;
+   font-size: 20px;
+   padding: 20px;
+   font-weight: 400;
+}
+
+h1{
+   font-size: 30px;
+   color: #5585b5;
+}
+
+.videoDataBlock th,td{
+   padding: 0.5rem;
+   border: 1px solid #5585b5;
+   height: 2rem;
+}
+
+.icon{
+   font-size: 25px;
+   color: #5585b5;
+}
+
+.content{
+   font-size: 20px;
+}
+
+.content form{
+   /*border: 1px solid black;*/
+   width: 500px;
+   padding: 15px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+
+.form-group label{
+   display: block;
+   padding: 5px;
+   color: #5585b5;
+}
+
+.form-group input,textarea{
+   width: 80%;
+   padding: 10px;
+   border: 1px solid #073260;
+   border-radius: 2px;
+}
+
+input,textarea::placeholder{
+   font-size: 15px;
+   font-family: sans-serif;
+}
+
+button{
+   padding:8px 15px;
+    background-color: #5585b5;
+    color: #ffffff;
+    border:1px solid #5585b5;
+    margin:5px;
+    font-size: 15px;
+}

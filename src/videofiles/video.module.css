@@ -1,0 +1,48 @@
+.videoBlock{
+    width: 100%;
+    display: flex;
+}
+
+.left{
+    flex-basis: 60%;
+}
+
+.right{
+    flex-basis: 40%;
+}
+
+.leftVideo{
+    width: 750px;
+    height: 500px;
+    margin: 20px;
+    border-radius: 2px;
+}
+
+.playerContainer{
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+.heading{
+    color:#5585b5;
+    margin: 0.5em;
+    font-weight: 400;
+}
+
+.btn{
+    padding:8px 15px;
+    background-color: #5585b5;
+    color: #ffffff;
+    border:1px solid #5585b5;
+    margin:5px;
+    font-size: 15px; 
+}
+
+.rightimg{
+    width: 300px;
+    height: 200px;
+    border-radius: 2px;
+    margin: 20px;
+    cursor: pointer;
+}
